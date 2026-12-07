@@ -1,0 +1,125 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1791642205411,
+      "tag": "0000_threat_intel_stats",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1791642257239,
+      "tag": "0001_threat_intel_incident_filters",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1791656984566,
+      "tag": "0002_add_telegram_alerts",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1791684963773,
+      "tag": "0003_newsletter_data_model",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1791684989869,
+      "tag": "0004_email_compliance_jobs",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1791685013391,
+      "tag": "0005_daily_newsletter_jobs",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1791685021658,
+      "tag": "0006_weekly_newsletter_jobs",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1791685035106,
+      "tag": "0007_weekly_newsletter_public",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1791708170739,
+      "tag": "0008_seo_indexing",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1791708183804,
+      "tag": "0009_weekly_newsletter_list",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1791726722290,
+      "tag": "0010_digest_delivery_health",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1791733752771,
+      "tag": "0011_weekly_day_default_monday",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1797071982616,
+      "tag": "0012_delivery_send_time_health",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1797148519169,
+      "tag": "0013_retire_legacy_digest_jobs",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1797438664786,
+      "tag": "0014_restart_safe_cron_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1797439767593,
+      "tag": "0015_disambiguate_cron_request_tracking",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1797439971241,
+      "tag": "0016_reserve_quiz_leaderboard_names",
+      "breakpoints": true
+    }
+  ]
+}
